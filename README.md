@@ -30,8 +30,11 @@ is installed using:
 If you get an error then pip needs to be installed. Instructions for installing 
 pip for for different operating systems can be found [here](https://pip.pypa.io/en/stable/installation/)   
 
-Once pip is installed you are ready to install Requests. Requests can be installed
-by running:   
+Once pip is installed you are ready to install Requests. In the CLI-Mate directory ther is a file
+named requirementes.txt Requests can be installed by running:
+> python -m pip install -r requirements.txt
+
+or, alternatively:
 > python -m pip install requests   
 
 If encountering permission issues on Windows try opening the shell and administrator
