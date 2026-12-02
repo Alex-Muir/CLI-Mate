@@ -110,6 +110,11 @@ located.
 ### Weather by city
 ![Screenshot of weather by city output](images/weather_by_city.png)
 
+## Running Tests
+Coin Jar uses Pytest for testing. To install Pytest, from the root of the Coin_Jar folder type:
+> pip install -r requirements-dev.txt
+
+To run test navigate into the Coin Jar directory and run `pytest`. The output will display "PASSED" or "FAILED".
 
 ## Bugs
 Please report bugs at https://github.com/Alex-Muir/CLI-Mate/issues
